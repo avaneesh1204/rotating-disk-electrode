@@ -1,0 +1,4 @@
+reaction,diffusion_coefficient_cm2_s,fit_error_cm2_s,r_squared
+Ferricyanide reduction,9.382e-06,4.9e-08,0.99996
+Ferrocyanide oxidation,8.021e-06,5.7e-08,0.99993
+Fe(II) oxidation,8.134e-06,2.1e-07,0.99908
